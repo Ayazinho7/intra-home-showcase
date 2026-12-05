@@ -1,10 +1,10 @@
-# Easy Home Pro
+# 🏠 Easy Home Pro
 
 **One shared place for family life.** Easy Home Pro, originally called Intra Home, is a web app that helps families coordinate everyday tasks from their phones and computers.
 
-[Open Easy Home Pro](https://easyhomepro.de/)
+[🌐 Open Easy Home Pro](https://easyhomepro.de/)
 
-## What families can do
+## ✨ What families can do
 
 - **Share chores.** Assign tasks, repeat them on selected weekdays, get reminders, and mark work complete with a photo.
 - **Shop together.** Maintain a shared grocery list and connect a Picnic account to sync its cart.
