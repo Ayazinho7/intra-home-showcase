@@ -1,19 +1,19 @@
 # 🏠 Easy Home Pro
 
-**One shared place for family life.** Easy Home Pro, originally called Intra Home, is a web app that helps families coordinate everyday tasks from their phones and computers.
+**Organisiert euren Familienalltag an einem Ort.** Easy Home Pro hieß ursprünglich Intra Home und läuft auf dem Smartphone und am Computer.
 
-[🌐 Open Easy Home Pro](https://easyhomepro.de/)
+[🌐 Zur öffentlichen Startseite von Easy Home Pro](https://easyhomepro.de/)
 
-## ✨ What families can do
+## ✨ Was ihr mit der App machen könnt
 
-- **Share chores.** Assign tasks, repeat them on selected weekdays, get reminders, and mark work complete with a photo.
-- **Shop together.** Maintain a shared grocery list and connect a Picnic account to sync its cart.
-- **Plan the week.** View family events and chores in a shared calendar and vote on meal ideas.
-- **Track household money.** Record shared expenses and plan allowances for children.
-- **Keep everyone up to date.** See daily task progress on the dashboard and invite family members to their own household.
+- **Aufgaben teilen.** Weist Aufgaben zu, wiederholt sie an bestimmten Wochentagen und bestätigt erledigte Aufgaben mit einem Foto.
+- **Gemeinsam einkaufen.** Pflegt eine gemeinsame Einkaufsliste und verbindet bei Bedarf euren Picnic-Warenkorb.
+- **Die Woche planen.** Seht Termine und Aufgaben im Familienkalender und stimmt über Essensideen ab.
+- **Die Haushaltskasse im Blick behalten.** Erfasst gemeinsame Ausgaben und plant das Taschengeld.
+- **Den Überblick behalten.** Seht den täglichen Aufgabenfortschritt und ladet Familienmitglieder in euren Haushalt ein.
 
-The app can be added to your phone’s home screen for quick access.
+Für den schnellen Zugriff könnt ihr die Web-App zum Startbildschirm eures Smartphones hinzufügen.
 
-## About this repository
+## Über dieses Repository
 
-This is the public project showcase. The application source is kept in a private repository.
+Hier stellen wir Easy Home Pro vor. Der Quellcode liegt in einem privaten Repository.
